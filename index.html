@@ -907,6 +907,22 @@
       }
     }
 
+
+    /* Mídia da apresentação */
+    .teacher-bio-media {
+      margin-top: 24px;
+      overflow: hidden;
+      border-radius: 18px;
+      border: 1px solid #ffd2e6;
+    }
+
+    .teacher-bio-media img,
+    .teacher-bio-media video {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
   </style>
 </head>
 
@@ -1107,6 +1123,14 @@
           <h3 class="teacher-bio-title" id="teacher-bio-heading">
             Quem é a <span>Teacher Carol?</span>
           </h3>
+          <!-- Área de mídia: a foto poderá ser substituída pelo vídeo de apresentação. -->
+          <div class="teacher-bio-media">
+            <img
+              src="Carol-apresentacao.webp"
+              alt="Teacher Carol escrevendo uma atividade de inglês no quadro"
+              loading="lazy"
+              decoding="async">
+          </div>
         </div>
 
         <div class="teacher-bio-copy">
