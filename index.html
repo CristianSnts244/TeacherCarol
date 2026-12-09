@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -843,6 +842,71 @@
       }
     }
 
+
+    /* APRESENTAÇÃO DA TEACHER CAROL */
+    #sobre {
+      scroll-margin-top: 80px;
+    }
+
+    .teacher-bio {
+      display: grid;
+      grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+      gap: clamp(24px, 5vw, 64px);
+      align-items: start;
+      margin-top: 45px;
+      padding: clamp(24px, 5vw, 52px);
+      background: #fff0f7;
+      border: 1px solid #ffd2e6;
+      border-radius: 25px;
+    }
+
+    .teacher-bio-title {
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+    }
+
+    .teacher-bio-title span {
+      color: #c51b68;
+    }
+
+    .teacher-bio-copy {
+      min-width: 0;
+      font-size: 17px;
+      line-height: 1.8;
+      color: #444;
+    }
+
+    .teacher-bio-copy p + p {
+      margin-top: 18px;
+    }
+
+    .teacher-bio-copy strong {
+      color: #171717;
+    }
+
+    .teacher-bio-quote {
+      margin-top: 28px;
+      padding: 18px 0 18px 20px;
+      border-left: 4px solid #ff2d8d;
+      color: #171717;
+      font-size: clamp(18px, 2.2vw, 24px);
+      font-weight: 800;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 850px) {
+      .teacher-bio {
+        grid-template-columns: minmax(0, 1fr);
+        margin-top: 32px;
+      }
+
+      .teacher-bio-copy {
+        font-size: 16px;
+      }
+    }
+
   </style>
 </head>
 
@@ -1034,6 +1098,35 @@
       <h2 class="section-title">
         Inglês não precisa ser complicado.
       </h2>
+
+
+      <!-- APRESENTAÇÃO DA TEACHER CAROL -->
+      <div class="teacher-bio" role="region" aria-labelledby="teacher-bio-heading">
+        <div>
+          <div class="section-label">Apresentação</div>
+          <h3 class="teacher-bio-title" id="teacher-bio-heading">
+            Quem é a <span>Teacher Carol?</span>
+          </h3>
+        </div>
+
+        <div class="teacher-bio-copy">
+          <p>
+            <strong>Professora de inglês</strong>, formada em Letras e pós-graduada em Psicopedagogia. Ao longo da minha trajetória, tive experiências em escolas das redes pública e privada, além de cursos de idiomas.
+          </p>
+
+          <p>
+            Atualmente, trabalho com aulas particulares de inglês online, criando experiências de aprendizagem que respeitam o ritmo, as necessidades e os objetivos de cada aluno.
+          </p>
+
+          <p>
+            Acredito que aprender inglês vai muito além de estudar regras gramaticais. Por isso, priorizo <strong>conteúdos autênticos, conversação e cultura pop</strong>, trazendo o idioma para situações reais e tornando o aprendizado mais leve e significativo.
+          </p>
+
+          <blockquote class="teacher-bio-quote" lang="en">
+            English is more than a language. It's about communication, culture and new possibilities!
+          </blockquote>
+        </div>
+      </div>
 
       <div class="cards">
 
@@ -1380,4 +1473,3 @@
 
 </body>
 </html>
-```
